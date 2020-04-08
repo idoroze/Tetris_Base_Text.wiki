@@ -8,5 +8,5 @@
 * Del – delete the element form the table
 * Stod – string to dir 
 * Dir – special type for direction
-+ Times - measure how many blocks to down the element
+* Times - measure how many blocks to down the element
 
