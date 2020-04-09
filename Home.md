@@ -1,4 +1,5 @@
 # Welcome to the Tetris_Base_Text wiki!
+hey this is my game i build the is tetris 
 
 ## function
 * Edge – make edge to the bored
