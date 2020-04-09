@@ -1,5 +1,11 @@
 # Welcome to the Tetris_Base_Text wiki!
-hey this is my game i build the is tetris 
+hey this is my game i build with golang
+
+## how to play:
+* w - change read
+* a - go left
+* d - go right
+* s - go down
 
 ## function
 * Edge – make edge to the bored
