@@ -1,5 +1,5 @@
 * how to play
 * how it work
-** theory
-** function
-** debug
+ - theory
+ - function
+ - debug
