@@ -1,2 +1,3 @@
 # how it work
-the main idea is the 
+
+## the bored
